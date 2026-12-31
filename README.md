@@ -179,4 +179,4 @@ Software Developer
 
 ## Assignment
 
-Developed as part of the **Robotics Software Engineer – Full Stack Assignment** for Unbox Robotics.
+Developed as part of the **Unbox Robotics Software Engineer – Full Stack Assignment** for Unbox Robotics.
