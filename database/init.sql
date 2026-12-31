@@ -1,0 +1,10 @@
+
+CREATE DATABASE IF NOT EXISTS unbox_speedometer;
+
+USE unbox_speedometer;
+
+CREATE TABLE IF NOT EXISTS speed_readings (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    speed DECIMAL(6,2) NOT NULL,
+    recorded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
